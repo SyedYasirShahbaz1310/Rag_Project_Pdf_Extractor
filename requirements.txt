@@ -1,0 +1,43 @@
+# Core LLM & Google API
+google-generativeai
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-core
+langchain-google-genai
+
+# Vector Database
+chromadb
+
+# Embeddings & Transformers
+sentence-transformers
+
+# Document Processing
+pypdf
+python-docx
+unstructured
+
+# Text Processing
+tiktoken
+
+# Environment variables
+python-dotenv
+
+# Web framework (optional for app)
+fastapi
+uvicorn
+
+# Utilities
+numpy
+pandas
+
+# For web scraping (optional)
+beautifulsoup4
+requests
+
+# For file handling
+fsspec
+
+# Logging & debugging
+loguru
